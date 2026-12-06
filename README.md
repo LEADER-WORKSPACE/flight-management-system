@@ -30,8 +30,6 @@ This system helps in organizing flight schedules, managing customer data, and ma
 2. Move the project folder to the `htdocs` directory inside XAMPP.
 3. Start Apache and MySQL from the XAMPP Control Panel.
 4. Import the database file into phpMyAdmin.
-5. Open your browser and run:
-   http://localhost/your-project-folder-name
 
 ---
 
